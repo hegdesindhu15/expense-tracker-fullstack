@@ -1,0 +1,4 @@
+target/
+backend/target/
+.idea/
+node_modules/
